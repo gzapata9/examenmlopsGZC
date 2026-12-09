@@ -9,3 +9,7 @@ __pycache__/
 
 # Temporales de pytest
 .pytest_tmp/
+
+# Modelos entrenados y secretos
+models/
+.env
