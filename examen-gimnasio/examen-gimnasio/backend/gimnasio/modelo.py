@@ -67,13 +67,13 @@ def clasificar_riesgo(probabilidad: float) -> str:
 
 def predecir(entrada: SocioEntrada, payload: dict) -> PrediccionSalida:
     # TODO C2
-    df_entrada = pd.DataFrame(entrada.model_dump())
+    df_entrada = pd.DataFrame([entrada.model_dump()])
     valores = codificar(df_entrada)
     modelo_payload = payload["modelo"]
     probabilidad = float(modelo_payload.predict_proba(valores)[0][1])
     return PrediccionSalida(probabilidad_baja=probabilidad,
                             riesgo=clasificar_riesgo(probabilidad),
-                            version_modelo=modelo_payload["version"])
+                            version_modelo=payload["version"])
 
 
 if __name__ == "__main__":
