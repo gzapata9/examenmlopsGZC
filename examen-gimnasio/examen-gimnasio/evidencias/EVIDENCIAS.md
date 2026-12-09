@@ -58,7 +58,7 @@ content-type: application/json
 Captura de `http://localhost:8501` con una predicción. Guárdala en esta carpeta
 como `frontend.png`.
 
-![Evidencia frontend](C:\Users\Guille\dev\examenmlopsGZC\examen-gimnasio\examen-gimnasio\evidencias\frontend_conectado.png)
+![Evidencia frontend](frontend_conectado.png)
 
 ## 6. Nota orientativa
 
